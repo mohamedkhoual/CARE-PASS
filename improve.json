@@ -1,0 +1,15 @@
+{
+ "regret_vs_ilp": {
+  "n": 900,
+  "share_regret_suboptimal": 0.78,
+  "mean_gap": 0.4131249580197329,
+  "max_gap": 7.85229188077039
+ },
+ "record_ILP_V3": 60.108447634910746,
+ "record_Greedy_V3": 59.017441341224604,
+ "record_ILP_V1": 60.898495243648505,
+ "record_Greedy_V1": 64.53516658533131,
+ "record_ILP_V3_beats_V1": 85,
+ "record_Greedy_V3_beats_V1": 2,
+ "record_ILP_V3_beats_GreedyV3": 433
+}
